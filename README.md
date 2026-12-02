@@ -1,9 +1,5 @@
 # Hi, I'm Varsha U! 👋
 
-🎓 Final-year Computer Science Engineering student  
-💻 Interested in Software Development, Artificial Intelligence, and Machine Learning  
-🌱 Continuously learning and building projects to improve my technical skills.
-
 ## 👩‍💻 About Me
 
 - 🎓 Pursuing B.E. in Computer Science and Engineering.
